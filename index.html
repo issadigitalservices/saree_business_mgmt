@@ -50,10 +50,62 @@
                 <input id="email" type="email" required>
             </label>
 
-            <label>
-                Password
-                <input id="password" type="password" required>
-            </label>
+            
+<label for="password">Password</label>
+
+<div style="position:relative; width:100%;">
+
+    <input
+        id="password"
+        type="password"
+        autocomplete="current-password"
+        required
+        style="width:100%; padding-right:45px; box-sizing:border-box;"
+    >
+
+    <button
+        type="button"
+        id="togglePassword"
+        aria-label="Show password"
+        aria-pressed="false"
+        style="
+            position:absolute;
+            right:12px;
+            top:50%;
+            transform:translateY(-50%);
+            background:transparent;
+            border:none;
+            padding:0;
+            cursor:pointer;
+            color:#64748b;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        "
+    >
+        <svg id="passwordEye"
+             xmlns="http://www.w3.org/2000/svg"
+             width="21"
+             height="21"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/>
+            <circle cx="12" cy="12" r="3"/>
+
+            <line id="passwordEyeSlash"
+                  x1="3" y1="3"
+                  x2="21" y2="21"
+                  style="display:none;"/>
+        </svg>
+    </button>
+
+</div>
+
 
             
 <button class="primary" type="submit">

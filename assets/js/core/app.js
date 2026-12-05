@@ -622,6 +622,38 @@ $('homeBottom').addEventListener('click', () => {
 $('loginForm').addEventListener('submit', login);
 
 
+// SHOW / HIDE LOGIN PASSWORD
+
+$('togglePassword').addEventListener('click', () => {
+
+    const passwordInput = $('password');
+    const toggleButton = $('togglePassword');
+    const eyeSlash = $('passwordEyeSlash');
+
+    const showPassword = passwordInput.type === 'password';
+
+    passwordInput.type = showPassword
+        ? 'text'
+        : 'password';
+
+    eyeSlash.style.display = showPassword
+        ? 'block'
+        : 'none';
+
+    toggleButton.setAttribute(
+        'aria-label',
+        showPassword ? 'Hide password' : 'Show password'
+    );
+
+    toggleButton.setAttribute(
+        'aria-pressed',
+        String(showPassword)
+    );
+
+});
+
+
+
 $('showRegister').addEventListener(
     'click',
     showRegisterScreen
@@ -663,6 +695,11 @@ async function initializeAuthentication() {
 
         onAuthStateChanged(auth, async user => {
             authResolved = true;
+
+            $('password').type = 'password';
+$('passwordEyeSlash').style.display = 'none';
+$('togglePassword').setAttribute('aria-label', 'Show password');
+$('togglePassword').setAttribute('aria-pressed', 'false');
 
             if (!user) {
                 currentUser = null;
