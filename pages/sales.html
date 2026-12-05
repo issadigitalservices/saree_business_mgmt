@@ -72,12 +72,12 @@
 
                 <label>
                     Quantity
-                    <input id="saleQty" type="number" min="1" step="1" value="1">
+                    <input id="saleQty" type="number" inputmode="numeric" min="1" step="1" value="1">
                 </label>
 
                 <label>
                     Selling Price / Unit (₹)
-                    <input id="salePrice" type="number" min="0.01" step="0.01">
+                    <input id="salePrice" type="number" inputmode="decimal" min="0.01" step="0.01">
                 </label>
 
             </div>
@@ -116,30 +116,31 @@
 
                 <label>
                     Courier Cost (₹)
-                    <input id="saleCourier" type="number" min="0" step="0.01" value="0">
+                    <input id="saleCourier" type="number" inputmode="decimal" min="0" step="0.01" value="0">
                 </label>
 
                 <label>
     Discount (₹)
-    <input id="saleDiscount" type="number" min="0" step="0.01" value="0">
+    <input id="saleDiscount" type="number" inputmode="decimal" min="0" step="0.01" value="0">
 </label>
 
                 
 <label>
     Amount Received (₹)
-    <input id="salePaid" type="number" min="0" step="0.01" value="0">
+    <input id="salePaid" type="number" inputmode="decimal" min="0" step="0.01" value="0">
 </label>
 
 <label>
     Additional Profit (₹)
     <input
-        id="saleAdditionalProfit"
-        type="number"
-        min="0"
-        step="0.01"
-        value="0"
-        placeholder="Enter additional profit"
-    >
+    id="saleAdditionalProfit"
+    type="number"
+    inputmode="decimal"
+    min="0"
+    step="0.01"
+    value="0"
+    placeholder="Enter additional profit"
+>
     <small style="color:#64748b;font-size:11px;">
         Internal profit adjustment — not included in customer receipt.
     </small>

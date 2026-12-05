@@ -126,32 +126,32 @@
 
                 <label>
                     Shipping & Packaging Cost (₹)
-                    <input id="shippingPackagingCost" type="number" min="0" step="0.01" placeholder="Enter shipping & packaging cost" required>
+                    <input id="shippingPackagingCost" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Enter shipping & packaging cost" required>
                 </label>
 
                 <label>
                     Product Cost (₹)
-                    <input id="purchaseCost" type="number" min="0" step="0.01" placeholder="Enter product cost" required>
+                    <input id="purchaseCost" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Enter product cost" required>
                 </label>
 
                 <label>
                     Total Unit Cost (₹)
-                    <input id="unitCost" type="number" readonly>
+                    <input id="unitCost" type="number" inputmode="decimal" readonly>
                 </label>
 
                 <label>
                     Selling Price (₹)
-                    <input id="sellingPrice" type="number" min="0" step="0.01" placeholder="Enter sellingPrice" required>
+                    <input id="sellingPrice" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Enter sellingPrice" required>
                 </label>
 
                 <label>
                     Profit Per Unit (₹)
-                    <input id="totalProfit" type="number" readonly>
+                    <input id="totalProfit" type="number" inputmode="decimal" readonly>
                 </label>
 
                 <label id="stockField">
                     Stock Quantity
-                    <input id="stockQuantity" type="number" min="0" step="1" value="1">
+                    <input id="stockQuantity" type="number" inputmode="numeric" min="0" step="1" value="1">
                 </label>
 
             </div>
@@ -174,12 +174,12 @@
 
                 <label>
                     Quantity
-                    <input id="directQuantity" type="number" min="1" step="1" value="1">
+                    <input id="directQuantity" type="number" inputmode="numeric" min="1" step="1" value="1">
                 </label>
 
                 <label>
                     Amount Received (₹)
-                    <input id="directPaid" type="number" min="0" step="0.01" placeholder="Enter amount received">
+                    <input id="directPaid" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Enter amount received">
                 </label>
 
                 <label>
