@@ -648,14 +648,14 @@ updateRemoveImageButton();
             bitmap.close();
 
             const blob = await new Promise(resolve => {
-                canvas.toBlob(resolve, 'image/webp', IMAGE_QUALITY);
+                canvas.toBlob(resolve, 'image/jpeg', IMAGE_QUALITY);
             });
 
             if (blob) {
-                return new File([blob], fileToProcess.name.replace(/\.[^.]+$/, '') + '.webp', {
-                    type: 'image/webp',
-                    lastModified: Date.now()
-                });
+                return new File([blob], fileToProcess.name.replace(/\.[^.]+$/, '') + '.jpg', {
+    type: 'image/jpeg',
+    lastModified: Date.now()
+});
             }
         } catch (err) {
             console.warn('Bitmap fast-path failed, using FileReader fallback:', err);
@@ -688,11 +688,11 @@ updateRemoveImageButton();
                             reject(new Error('Canvas image compression failed.'));
                             return;
                         }
-                        resolve(new File([blob], fileToProcess.name.replace(/\.[^.]+$/, '') + '.webp', {
-                            type: 'image/webp',
-                            lastModified: Date.now()
-                        }));
-                    }, 'image/webp', IMAGE_QUALITY);
+                        resolve(new File([blob], fileToProcess.name.replace(/\.[^.]+$/, '') + '.jpg', {
+    type: 'image/jpeg',
+    lastModified: Date.now()
+}));
+                    }, 'image/jpeg', IMAGE_QUALITY);
                 };
                 img.onerror = () => {
                     reject(new Error('Could not decode image file. Please try another image.'));
